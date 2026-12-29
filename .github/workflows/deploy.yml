@@ -223,7 +223,7 @@ jobs:
             set -e
 
             echo "Restarting FastAPI backend service..."
-            if sudo supervisorctl restart imadsaddik_com; then
+            if sudo supervisorctl restart portfolio; then
               echo "FastAPI backend restarted successfully."
             else
               echo "Error: Failed to restart FastAPI backend."
@@ -232,11 +232,11 @@ jobs:
 
             # Verify the service is running
             sleep 5
-            if sudo supervisorctl status imadsaddik_com | grep -q "RUNNING"; then
+            if sudo supervisorctl status portfolio | grep -q "RUNNING"; then
               echo "FastAPI backend is running."
             else
               echo "Error: FastAPI backend failed to start properly."
-              sudo supervisorctl status imadsaddik_com
+              sudo supervisorctl status portfolio
               exit 1
             fi
 
