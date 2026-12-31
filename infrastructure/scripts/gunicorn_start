@@ -1,6 +1,6 @@
 #!/bin/bash
 
-NAME='imadsaddik_com'
+NAME='portfolio'
 APPDIR=/web_app/backend
 SOCKFILE=/web_app/backend/venv/run/gunicorn.sock
 USER=imad
